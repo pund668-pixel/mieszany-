@@ -1,0 +1,8 @@
+{
+  "name": "Mieszany Mieszany",
+  "description": "Premium full-stack restaurant website with online ordering, admin dashboard, table reservations, and an AI support assistant for Mieszany Mieszany Kebab & Momo.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
